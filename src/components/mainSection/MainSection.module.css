@@ -1,0 +1,38 @@
+.parentMain{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+
+
+}
+.parentCard{
+
+
+
+}
+
+.cardPicture{
+width: 200px;
+height: 80px;
+
+}
+.cardTitle{
+
+}
+.cardText{
+
+}
+.parentButtons{
+
+
+}
+.cardButtonChangeToLeft{
+
+
+}
+.cardButtonChangeToRight{
+
+}
+.cardButtonOpenModal{
+
+}
