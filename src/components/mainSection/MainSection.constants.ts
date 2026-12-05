@@ -1,1 +1,2 @@
-export const arrayCards: string[]  = ["./public/apple.png", "./public/biscvit.png", "./public/cherry.png", "./public/cherry2.png", "./public/puding.png"]
+export const arrayCards: string[]   = [ "./public/apple.png", "./public/biscvit.png", "./public/cherry.png", "./public/cherry2.png", "./public/potato.png", "./public/puding.png", "./public/oladushki.png"]
+export const arrayDublicate: string[] | null = []
